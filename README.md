@@ -27,7 +27,10 @@
 
 Запуск: 
 ```bash
-cd HW
+./run.sh build_generator
+./run.sh run_generator
+./run.sh build_reporter
+./run.sh run_reporter
 ```
 Остальные команды ровно как в условии. 
 
